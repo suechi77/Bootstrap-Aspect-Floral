@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 5 Gallery for Aspect</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<header class="container-fluid bg hero">
+  <nav class="navbar navbar-expand-sm navbar-light">
+    <div class="container">
+        <a class="navbar-brand" href="#"> <img src="../images/logo.png" alt="aspect logo"></a>
+        <button class="navbar-toggler" type="button" aria-label="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item text-end">
+          <a class="nav-link" href="newaspect.html">Home</a>
+        </li>
+        <li class="nav-item text-end">
+          <a class="nav-link" href="newaspect.html#services">Services</a>
+        </li>
+        <li class="nav-item text-end">
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-item text-end">
+          <a class="nav-link" href="aboutus.html">About</a>
+        </li>
+      </ul>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </div> <!-- collapse navbar-collapse -->
+  </div> <!-- container -->
+  </nav>
+</header>
+
+<body>
+    <div class="container my-5"> <!-- my-5 is a utility class used to apply margin to an element.my-5 adds a margin of 3rem to both the top and bottom of the element -->
+        <h1 class="text-center mb-5"><strong>Floral Gallery</strong></h1><!--  mb-5 is a utility class used to apply margin, but specifically to the bottom of an element mb-5 adds a margin of 3rem to the bottom of the element-->
+        <h2 class="text-center mb-3 title1"> - Events and Bouquets - </h2>
+        
+        <div class="row">
+            <a href="../images/event.jpg" data-toggle="lightbox" aria-label="Event flower 1" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/event.jpg" alt="img" class="img-fluid">
+            </a> <!--the class data-toggle="lightbox" is required for the gallery to work -->
+            <a href="../images/event-2.jpg" data-toggle="lightbox" aria-label="Event flower 2" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/event-2.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/event-3.jpg" data-toggle="lightbox" aria-label="Event flower 3" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/event-3.jpg" alt="img" class="img-fluid">
+            </a>
+        </div>
+        <div class="row">
+            <a href="../images/event-4.jpg" data-toggle="lightbox" aria-label="Event flower 4" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/event-4.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/bouquet-gallery.jpg" data-toggle="lightbox" aria-label="Bouquet 1" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/bouquet-gallery.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/bouquet2-gallery.jpg" data-toggle="lightbox" aria-label="Bouquet 2" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/bouquet2-gallery.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/bouquet3-gallery.jpg" data-toggle="lightbox" aria-label="Bouquet 3" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/bouquet3-gallery.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/bouquet4-gallery.jpg" data-toggle="lightbox" aria-label="Bouquet 4" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/bouquet4-gallery.jpg" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/bouquet5-gallery.jpg" data-toggle="lightbox" aria-label="Bouquet 5" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/bouquet5-gallery.jpg" alt="img" class="img-fluid">
+            </a>
+        </div>
+    </div> <!-- container -->
+
+    <div class="container my-5">
+        <h2 class="text-center mb-3 title1"> - Seed Plants - </h2>
+        
+        <div class="row">
+            <a href="../images/seedplant1.JPG" data-toggle="lightbox" aria-label="Seed plant 1" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/seedplant1.JPG" alt="img" class="img-fluid">
+            </a> <!--the class data-toggle="lightbox" is required for the gallery to work -->
+            <a href="../images/seedplant2.JPG" data-toggle="lightbox" aria-label="Seed plant 2" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/seedplant2.JPG" alt="img" class="img-fluid">
+            </a>
+            <a href="../images/seedplant3.JPG" data-toggle="lightbox" aria-label="Seed plant 3" data-gallery="example-gallery" class="col-sm-4">
+                <img src="../images/seedplant3.JPG" alt="img" class="img-fluid">
+            </a>
+        </div>
+
+    </div> <!-- container -->
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+      <div class="footer-left">
+        <img src="../images/logo.png" alt="Aspect Logo" class="logo">
+        <p>Stay updated with our latest floral inspirations and special offers</p>
+        <form>
+          <input type="email" placeholder="Enter email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="disclaimer">By subscribing, you agree to our privacy policy and communications.</p>
+      </div>
+      <div class="footer-right">
+        <p class="social-title"><strong>Socials</strong></p>
+        <ul>
+          <li><img src="../images/Footer/1/Instagram.png" alt="Instagram" class="social-img"><a href="#">Instagram</a></li>
+          <li><img src="../images/Footer/1/tiktok.png" alt="TikTok" class="social-img"><a href="#">TikTok</a></li>
+          <li><img src="../images/Footer/1/LinkedIn.png" alt="LinkedIn" class="social-img"><a href="#">LinkedIn</a></li>
+        </ul>
+        <p class="copyright">© 2025 Aspect Floral Design. All rights reserved.</p>
+      </div>
+    </div>
+</footer>
+
+
+<!-- its important that these two js files are placed at the bottom of the document -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
+</body>
+</html>
