@@ -29,4 +29,4 @@ A multi-page responsive website built with HTML, CSS, and Bootstrap 5, created f
 
 ## Running Locally
 
-Open [newaspect.html](newaspect.html) in a browser, or serve the folder with a local server (e.g. VS Code Live Server) for the best experience.
+It is recommended to open [newaspect.html](newaspect.html) in Google browser for the best experience. Thank you.
